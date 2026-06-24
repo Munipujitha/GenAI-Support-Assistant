@@ -1,0 +1,47 @@
+PASSWORD RESET
+
+To reset password:
+
+1. Open Login Page
+2. Click Forgot Password
+3. Enter registered email
+4. Check email
+5. Create new password
+
+ACCOUNT LOCK
+
+If account is locked:
+
+1. Wait 30 minutes
+2. Contact support team
+3. Verify account ownership
+
+SOFTWARE INSTALLATION
+
+1. Download installer
+2. Run setup.exe
+3. Follow installation wizard
+4. Restart system
+
+VPN CONNECTION
+
+1. Open VPN Client
+2. Enter credentials
+3. Connect to corporate network
+
+EMAIL CONFIGURATION
+
+1. Open Outlook
+2. Add corporate email
+3. Enter password
+4. Sync mailbox
+
+PRINTER TROUBLESHOOTING
+
+If printer is not working:
+
+1. Check power connection
+2. Check network connection
+3. Restart printer
+4. Reinstall printer driver
+5. Contact IT support
